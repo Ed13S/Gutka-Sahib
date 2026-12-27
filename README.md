@@ -9,6 +9,8 @@ Read daily banis in English letters, with no data needed.
 3. Open it from the new icon once while still online. After that it works offline.
 
 ## Banis
-Japji, Jaap, Tav Prasad Savaiye, Chaupai, Anand, Rehras, Sohila, Ardaas, Shabad Hazare.
+Japji, Jaap, Tav Prasad Savaiye, Chaupai, Anand, Rehras, Sohila, Ardaas, Shabad Hazare, Sukhmani.
 
-The English spelling is computer-generated and may contain mistakes. Gurbani text: Shabad OS Database.
+**Rehras Sahib** follows the SGPC Sikh Rehat Maryada. **Rehras Sahib (long)** has the extra shabads some families and Gurdwaras read.
+
+The English spelling is computer-generated and may contain mistakes. Gurbani text: Shabad OS Database, checked against BaniDB and SikhJS.
