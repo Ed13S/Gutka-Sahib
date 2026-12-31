@@ -13,8 +13,6 @@ Japji, Jaap, Tav Prasad Savaiye, Chaupai, Anand, Rehras, Sohila, Ardaas, Shabad 
 
 **Dasam Granth:** tap it on the first page, then pick a bani. Long ones are split into parts.
 
-**Sarbloh Granth:** short extracts only, not the whole Granth.
-
 **Rehras Sahib** follows the SGPC Sikh Rehat Maryada. **Rehras Sahib (long)** has the extra shabads some families and Gurdwaras read.
 
 The English spelling is computer-generated and may contain mistakes. Gurbani text: Shabad OS Database, checked against BaniDB and SikhJS.
