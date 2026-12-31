@@ -9,7 +9,11 @@ Read daily banis in English letters, with no data needed.
 3. Open it from the new icon once while still online. After that it works offline.
 
 ## Banis
-Japji, Jaap, Tav Prasad Savaiye, Chaupai, Anand, Rehras, Sohila, Ardaas, Shabad Hazare, Sukhmani, Akal Ustat.
+Japji, Jaap, Tav Prasad Savaiye, Chaupai, Anand, Rehras, Sohila, Ardaas, Shabad Hazare, Sukhmani.
+
+**Dasam Granth:** tap it on the first page, then pick a bani. Long ones are split into parts.
+
+**Sarbloh Granth:** short extracts only, not the whole Granth.
 
 **Rehras Sahib** follows the SGPC Sikh Rehat Maryada. **Rehras Sahib (long)** has the extra shabads some families and Gurdwaras read.
 
